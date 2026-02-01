@@ -33,6 +33,7 @@ This project uses **supervised machine learning** to classify whether a patient 
 ---
 
 ---
+## 📁 Project Structure
 
 ## 📥 Dataset
 
@@ -87,5 +88,11 @@ classification-machine-learning-model.ipynb
 ---
 
 
-## 📁 Project Structure
+🤝 Contributions
 
+Contributions are welcome!
+Fork this repository and submit a pull request.
+
+🙌 Acknowledgments
+
+Thanks to the Kaggle community and the dataset author for providing the Heart Failure Prediction Dataset.
