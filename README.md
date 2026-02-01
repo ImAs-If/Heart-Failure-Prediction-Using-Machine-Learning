@@ -70,23 +70,17 @@ Target variable:
 ## 🚀 How to Run the Project
 
 1. Clone this repository:
-```bash
+
 git clone https://github.com/ImAs-If/Heart-Failure-Prediction-Using-Machine-Learning.git
 
 2. Go to the project directory:
-cd your-repo-name
+cd Heart-Failure-Prediction-Using-Machine-Learning
 
 3.Open the notebook:
 Kaggle or jupyter notebook
 
 4.Run:
 classification-machine-learning-model.ipynb
-
-
-
-
----
-
 
 🤝 Contributions
 
@@ -95,4 +89,5 @@ Fork this repository and submit a pull request.
 
 🙌 Acknowledgments
 
-Thanks to the Kaggle community and the dataset author for providing the Heart Failure Prediction Dataset.
+Thanks to the Kaggle community and the dataset author for providing the Heart Failure Prediction Dataset
+
