@@ -82,12 +82,4 @@ Kaggle or jupyter notebook
 4.Run:
 classification-machine-learning-model.ipynb
 
-🤝 Contributions
-
-Contributions are welcome!
-Fork this repository and submit a pull request.
-
-🙌 Acknowledgments
-
-Thanks to the Kaggle community and the dataset author for providing the Heart Failure Prediction Dataset
 
